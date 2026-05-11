@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="jquery-3.6.4.min.js"></script>
+    <script src="jquery-ui.min.js"></script>
+    <title>Document</title>
+</head>
+<body>
+    <button>Animate</button>
+    <div class="div1" style="border: 1px solid black; padding: 20px; background-color: blueviolet;
+    width: 50px; height: 50px;position:absolute;"></div> 
+
+    <script>
+        $(document).ready(function() {
+            $("button").click(function() {
+
+                // Change la couleur
+                $(".div1").css({"background-color":"blue"});
+                
+
+                // Paramètre Propriétés (ex: left: '500px', width: '100px') et Paramètre de rapidité: "slow", "fast" ou en milliseconds.
+                $(".div1").animate({
+                    height: '500px',
+                }, "slow");
+                
+                $(".div1").animate({
+                    width: '500px',
+                }, "slow");
+
+                $(".div1").animate({
+                    width: '50px',
+                    left: '550px',
+                }, "slow");
+
+                $(".div1").animate({
+                    height: '50px',
+                }, "slow");
+                
+                $(".div1").animate({
+                    left: '0px',
+                    backgroundColor: "green"
+                }, "slow");
+
+                $(".div1").animate({
+                    borderRadius: "10px",
+                    color: "red",
+                    fontSize: "20px",
+                }, { complete: function() {
+                    $(".div1").html("<p>You win!</p>");
+                }});
+                
+            })
+        })
+    </script>
+</body>
+</html>

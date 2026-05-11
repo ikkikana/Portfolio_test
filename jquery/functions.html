@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="jquery-3.6.4.min.js"></script>
+    <title>JQuery</title>
+</head>
+<body>
+    <button class="fadein">FadeIn</button>
+    <button class="fadeout">FadeOut</button>
+    <button class="fadeto">FadeTo</button>
+
+    <div id="div1" style="border: 1px solid black; padding: 20px; background-color: blueviolet;
+    width: 50px; height: 50px; margin: 20px;"></div> 
+
+
+    <script>
+        $(document).ready(function() {
+            $(".fadeout").click(function(){
+                $("#div1").fadeOut(1000); // Paramètres : "slow", "fast", ou en millisecondes (1000).
+            });
+            $(".fadein").click(function(){
+                $("#div1").fadeIn("slow"); // Paramètres : "slow", "fast", ou en millisecondes .
+            });
+
+            // Autre fonction : fadeToggle
+
+            $(".fadeto").click(function(){
+                $("#div1").fadeTo("slow", 0.15); // Paramètres : "slow", "fast", ou en millisecondes et une valeur entre 0 à 1 pour l'opacité
+            });
+        });
+    </script>
+</body>
+</html>
